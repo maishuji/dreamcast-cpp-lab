@@ -1,6 +1,10 @@
-# maishuji-lab
+# dreamcast-cpp-lab
 
-A small C++20 learning framework over KallistiOS for exploring Sega Dreamcast hardware. The project aims to make KOS easier to use while keeping PVR lists, textures, memory, submission, and synchronization visible.
+A C++20 laboratory for the Sega Dreamcast: small test programs over KallistiOS that double as reference examples for using the console properly. They keep PVR lists, textures, memory, submission, and synchronization visible.
+
+![Frustum culling example running in Flycast: two visible triangles above a map that marks each object as inside, on the edge or outside the camera view](docs/assets/frustum-culling-flycast.png)
+
+*The [frustum culling example](docs/frustum-culling.md), captured in the Flycast emulator.*
 
 ## Set up the development environment
 

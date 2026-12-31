@@ -6,7 +6,7 @@ in subdirectories.
 
 ## Project context
 
-maishuji-lab is an educational C++20 framework over public KallistiOS APIs for
+dreamcast-cpp-lab is an educational C++20 framework over public KallistiOS APIs for
 the Sega Dreamcast. Keep Dreamcast concepts, costs, lifetimes, and hardware
 boundaries visible. Read the relevant README and `docs/` files before changing
 build, KOS, PVR, Flycast, or runtime behavior.

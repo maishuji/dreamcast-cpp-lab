@@ -1,6 +1,6 @@
 # Raw KOS/PVR boundary
 
-This document records the raw baseline used to define the maishuji-lab
+This document records the raw baseline used to define the dreamcast-cpp-lab
 rendering abstractions. The target source of truth is the pinned KallistiOS
 environment in [`tools/toolchain.lock`](../tools/toolchain.lock): KOS 2.3.0, source snapshot
 `06SEP26`, commit `63702a858c17c915b564b378407b1576c78668ec`.

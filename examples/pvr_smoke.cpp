@@ -38,7 +38,7 @@ struct GlobalRuntimeProbe {
 
     ~GlobalRuntimeProbe() {
         global_destructor_runs = 1;
-        dbglog(DBG_NOTICE, "maishuji-lab: global destructor passed\n");
+        dbglog(DBG_NOTICE, "dreamcast-cpp-lab: global destructor passed\n");
     }
 };
 
@@ -114,10 +114,10 @@ int draw_frame() {
 int shutdown_pvr() {
     int status = pvr_wait_render_done();
     if(status < 0)
-        dbglog(DBG_ERROR, "maishuji-lab: PVR render wait failed during shutdown\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: PVR render wait failed during shutdown\n");
 
     if(pvr_shutdown() < 0) {
-        dbglog(DBG_ERROR, "maishuji-lab: PVR shutdown failed\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: PVR shutdown failed\n");
         status = -1;
     }
 
@@ -127,7 +127,7 @@ int shutdown_pvr() {
 
 bool run_runtime_probes() {
     if(global_constructor_runs != 1) {
-        dbglog(DBG_ERROR, "maishuji-lab: global constructor probe failed\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: global constructor probe failed\n");
         return false;
     }
 
@@ -138,7 +138,7 @@ bool run_runtime_probes() {
         (void)moved;
     }
     if(destructions != 1) {
-        dbglog(DBG_ERROR, "maishuji-lab: local move-only cleanup probe failed\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: local move-only cleanup probe failed\n");
         return false;
     }
 
@@ -147,11 +147,11 @@ bool run_runtime_probes() {
         pvr_mem_malloc(available_texture_memory + 32);
     if(failed_allocation != nullptr) {
         pvr_mem_free(failed_allocation);
-        dbglog(DBG_ERROR, "maishuji-lab: allocation failure probe unexpectedly succeeded\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: allocation failure probe unexpectedly succeeded\n");
         return false;
     }
 
-    dbglog(DBG_NOTICE, "maishuji-lab: runtime probes passed\n");
+    dbglog(DBG_NOTICE, "dreamcast-cpp-lab: runtime probes passed\n");
     return true;
 }
 
@@ -173,7 +173,7 @@ int main() {
     };
 
     if(pvr_init(&pvr_params) < 0) {
-        dbglog(DBG_ERROR, "maishuji-lab: PVR initialization failed\n");
+        dbglog(DBG_ERROR, "dreamcast-cpp-lab: PVR initialization failed\n");
         return 1;
     }
     if(!run_runtime_probes()) {
@@ -197,7 +197,7 @@ int main() {
     constexpr int reference_frames = 600;
     for(int frame = 0; frame < reference_frames; ++frame) {
         if(draw_frame() < 0) {
-            dbglog(DBG_ERROR, "maishuji-lab: PVR frame submission failed\n");
+            dbglog(DBG_ERROR, "dreamcast-cpp-lab: PVR frame submission failed\n");
             shutdown_pvr();
             return 1;
         }
@@ -205,6 +205,6 @@ int main() {
 
     if(shutdown_pvr() < 0)
         return 1;
-    dbglog(DBG_NOTICE, "maishuji-lab: normal shutdown passed\n");
+    dbglog(DBG_NOTICE, "dreamcast-cpp-lab: normal shutdown passed\n");
     return global_destructor_runs == 0 ? 0 : 1;
 }

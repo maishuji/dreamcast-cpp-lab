@@ -52,7 +52,7 @@ size_summary="$build_dir/target-size.txt"
 lock_copy="$build_dir/target-toolchain.lock"
 
 {
-    echo "maishuji-lab target build manifest"
+    echo "dreamcast-cpp-lab target build manifest"
     echo "source_commit: $source_commit"
     echo "build_type: $build_type"
     echo "toolchain_lock: tools/toolchain.lock"
@@ -77,7 +77,7 @@ lock_copy="$build_dir/target-toolchain.lock"
 } > "$manifest"
 
 {
-    echo "maishuji-lab ELF size summary"
+    echo "dreamcast-cpp-lab ELF size summary"
     echo "source_commit: $source_commit"
     echo "build_type: $build_type"
     echo

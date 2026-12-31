@@ -149,70 +149,70 @@ dreamcast-build: dreamcast-configure
 # Package the default PVR smoke ELF as a self-booting CDI.
 # Override DC_ELF and DC_CDI to package a different program.
 dreamcast-smoke-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_ELF)" -o "$(DC_CDI)" -n "maishuji-lab PVR smoke"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_ELF)" -o "$(DC_CDI)" -n "dreamcast-cpp-lab PVR smoke"
 
 dreamcast-lifecycle-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_LIFECYCLE_ELF)" -o "$(DC_LIFECYCLE_CDI)" -n "maishuji-lab hello PVR lifecycle"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_LIFECYCLE_ELF)" -o "$(DC_LIFECYCLE_CDI)" -n "dreamcast-cpp-lab hello PVR lifecycle"
 
 dreamcast-textured-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXTURED_ELF)" -o "$(DC_TEXTURED_CDI)" -n "maishuji-lab textured quad"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXTURED_ELF)" -o "$(DC_TEXTURED_CDI)" -n "dreamcast-cpp-lab textured quad"
 
 dreamcast-pixel-sprites-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PIXEL_SPRITES_ELF)" -o "$(DC_PIXEL_SPRITES_CDI)" -n "maishuji-lab pixel sprites"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PIXEL_SPRITES_ELF)" -o "$(DC_PIXEL_SPRITES_CDI)" -n "dreamcast-cpp-lab pixel sprites"
 
 dreamcast-basic-3d-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_BASIC_3D_ELF)" -o "$(DC_BASIC_3D_CDI)" -n "maishuji-lab basic 3D"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_BASIC_3D_ELF)" -o "$(DC_BASIC_3D_CDI)" -n "dreamcast-cpp-lab basic 3D"
 
 dreamcast-fogged-3d-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_FOGGED_3D_ELF)" -o "$(DC_FOGGED_3D_CDI)" -n "maishuji-lab fogged 3D"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_FOGGED_3D_ELF)" -o "$(DC_FOGGED_3D_CDI)" -n "dreamcast-cpp-lab fogged 3D"
 
 dreamcast-lighting-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_LIGHTING_ELF)" -o "$(DC_LIGHTING_CDI)" -n "maishuji-lab PVR offset-color lighting"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_LIGHTING_ELF)" -o "$(DC_LIGHTING_CDI)" -n "dreamcast-cpp-lab PVR offset-color lighting"
 
 dreamcast-text-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXT_ELF)" -o "$(DC_TEXT_CDI)" -n "maishuji-lab PVR text"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXT_ELF)" -o "$(DC_TEXT_CDI)" -n "dreamcast-cpp-lab PVR text"
 
 dreamcast-particles-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PARTICLES_ELF)" -o "$(DC_PARTICLES_CDI)" -n "maishuji-lab particle batch"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PARTICLES_ELF)" -o "$(DC_PARTICLES_CDI)" -n "dreamcast-cpp-lab particle batch"
 
 dreamcast-budget-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_BUDGET_ELF)" -o "$(DC_BUDGET_CDI)" -n "maishuji-lab PVR packet budget"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_BUDGET_ELF)" -o "$(DC_BUDGET_CDI)" -n "dreamcast-cpp-lab PVR packet budget"
 
 dreamcast-advanced-text-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_ADVANCED_TEXT_ELF)" -o "$(DC_ADVANCED_TEXT_CDI)" -n "maishuji-lab advanced multilingual text"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_ADVANCED_TEXT_ELF)" -o "$(DC_ADVANCED_TEXT_CDI)" -n "dreamcast-cpp-lab advanced multilingual text"
 
 dreamcast-pvr-asset-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PVR_ASSET_ELF)" -o "$(DC_PVR_ASSET_CDI)" -n "maishuji-lab PVR asset"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_PVR_ASSET_ELF)" -o "$(DC_PVR_ASSET_CDI)" -n "dreamcast-cpp-lab PVR asset"
 
 dreamcast-textured-3d-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXTURED_3D_ELF)" -o "$(DC_TEXTURED_3D_CDI)" -n "maishuji-lab textured 3D"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TEXTURED_3D_ELF)" -o "$(DC_TEXTURED_3D_CDI)" -n "dreamcast-cpp-lab textured 3D"
 
 dreamcast-heightmapped-terrain-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_HEIGHTMAPPED_TERRAIN_ELF)" -o "$(DC_HEIGHTMAPPED_TERRAIN_CDI)" -n "maishuji-lab heightmapped terrain"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_HEIGHTMAPPED_TERRAIN_ELF)" -o "$(DC_HEIGHTMAPPED_TERRAIN_CDI)" -n "dreamcast-cpp-lab heightmapped terrain"
 
 dreamcast-terrain-walk-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TERRAIN_WALK_ELF)" -o "$(DC_TERRAIN_WALK_CDI)" -n "maishuji-lab terrain walk"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TERRAIN_WALK_ELF)" -o "$(DC_TERRAIN_WALK_CDI)" -n "dreamcast-cpp-lab terrain walk"
 
 dreamcast-mipmap-texture-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MIPMAP_TEXTURE_ELF)" -o "$(DC_MIPMAP_TEXTURE_CDI)" -n "maishuji-lab mipmap texture"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MIPMAP_TEXTURE_ELF)" -o "$(DC_MIPMAP_TEXTURE_CDI)" -n "dreamcast-cpp-lab mipmap texture"
 
 dreamcast-model-loader-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MODEL_LOADER_ELF)" -o "$(DC_MODEL_LOADER_CDI)" -n "maishuji-lab model loader"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MODEL_LOADER_ELF)" -o "$(DC_MODEL_LOADER_CDI)" -n "dreamcast-cpp-lab model loader"
 
 dreamcast-human-model-loader-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_HUMAN_MODEL_LOADER_ELF)" -o "$(DC_HUMAN_MODEL_LOADER_CDI)" -n "maishuji-lab human model loader"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_HUMAN_MODEL_LOADER_ELF)" -o "$(DC_HUMAN_MODEL_LOADER_CDI)" -n "dreamcast-cpp-lab human model loader"
 
 dreamcast-multi-texture-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MULTI_TEXTURE_ELF)" -o "$(DC_MULTI_TEXTURE_CDI)" -n "maishuji-lab multi-texture"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_MULTI_TEXTURE_ELF)" -o "$(DC_MULTI_TEXTURE_CDI)" -n "dreamcast-cpp-lab multi-texture"
 
 dreamcast-pvr-tile-workload-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TILE_WORKLOAD_ELF)" -o "$(DC_TILE_WORKLOAD_CDI)" -n "maishuji-lab PVR tile workload"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_TILE_WORKLOAD_ELF)" -o "$(DC_TILE_WORKLOAD_CDI)" -n "dreamcast-cpp-lab PVR tile workload"
 
 dreamcast-frustum-culling-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_FRUSTUM_CULLING_ELF)" -o "$(DC_FRUSTUM_CULLING_CDI)" -n "maishuji-lab frustum culling"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_FRUSTUM_CULLING_ELF)" -o "$(DC_FRUSTUM_CULLING_CDI)" -n "dreamcast-cpp-lab frustum culling"
 
 dreamcast-controller-state-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_CONTROLLER_STATE_ELF)" -o "$(DC_CONTROLLER_STATE_CDI)" -n "maishuji-lab controller state"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_CONTROLLER_STATE_ELF)" -o "$(DC_CONTROLLER_STATE_CDI)" -n "dreamcast-cpp-lab controller state"
 
 dreamcast-controller-state-scripted-cdi: dreamcast-build
 	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_CONTROLLER_SCRIPTED_ELF)" -o "$(DC_CONTROLLER_SCRIPTED_CDI)" -n "maishuji scripted input"
@@ -242,7 +242,7 @@ dreamcast-input-camera-scripted-cdi: dreamcast-build
 	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_INPUT_CAMERA_SCRIPTED_ELF)" -o "$(DC_INPUT_CAMERA_SCRIPTED_CDI)" -n "maishuji scripted camera"
 
 dreamcast-dynamic-lighting-cdi: dreamcast-build
-	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_DYNAMIC_LIGHTING_ELF)" -o "$(DC_DYNAMIC_LIGHTING_CDI)" -n "maishuji-lab dynamic lighting"
+	./tools/with-kos.sh "$(MKDCDISC)" $(MKDCDISC_OPTIONS) -e "$(DC_DYNAMIC_LIGHTING_ELF)" -o "$(DC_DYNAMIC_LIGHTING_CDI)" -n "dreamcast-cpp-lab dynamic lighting"
 
 dreamcast-makefile-smoke: check-toolchain
 	./tools/with-kos.sh "$(MAKE)" -f tools/kos-makefile-smoke.mk BUILD_DIR="$(KOS_MAKEFILE_BUILD_DIR)"

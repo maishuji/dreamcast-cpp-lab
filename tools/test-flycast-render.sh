@@ -214,9 +214,9 @@ last_check_output=
 stable_count=0
 
 runtime_probes_passed() {
-    grep -q 'maishuji-lab: runtime probes passed' "$log_file" &&
-        grep -q 'maishuji-lab: normal shutdown passed' "$log_file" &&
-        grep -q 'maishuji-lab: global destructor passed' "$log_file"
+    grep -q 'dreamcast-cpp-lab: runtime probes passed' "$log_file" &&
+        grep -q 'dreamcast-cpp-lab: normal shutdown passed' "$log_file" &&
+        grep -q 'dreamcast-cpp-lab: global destructor passed' "$log_file"
 }
 
 runtime_gate_passed() {
