@@ -154,9 +154,9 @@ records a case where the marker passed while rendering was incorrect.
 The raw PVR smoke emits these markers:
 
 ```text
-maishuji-lab: runtime probes passed
-maishuji-lab: normal shutdown passed
-maishuji-lab: global destructor passed
+dreamcast-cpp-lab: runtime probes passed
+dreamcast-cpp-lab: normal shutdown passed
+dreamcast-cpp-lab: global destructor passed
 ```
 
 They cover different points in the target lifetime:
